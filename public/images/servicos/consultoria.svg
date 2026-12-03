@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#011042"/><stop offset=".6" stop-color="#012067"/><stop offset="1" stop-color="#0142AC"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0185F3"/><stop offset="1" stop-color="#02EBFC"/></linearGradient>
+<linearGradient id="pn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0142AC"/><stop offset="1" stop-color="#012067"/></linearGradient>
+<radialGradient id="gl"><stop offset="0" stop-color="#02EBFC" stop-opacity=".40"/><stop offset="1" stop-color="#02EBFC" stop-opacity="0"/></radialGradient>
+<pattern id="gr" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity=".06"/></pattern>
+</defs>
+<rect width="640" height="360" fill="url(#bg)"/><rect width="640" height="360" fill="url(#gr)"/>
+<circle cx="470" cy="90" r="220" fill="url(#gl)"/>
+<path d="M-20 330C160 250 380 300 660 190" fill="none" stroke="url(#ac)" stroke-width="3" stroke-opacity=".5"/>
+<rect x="80" y="60" width="330" height="230" rx="14" fill="url(#pn)" stroke="#0185F3" stroke-opacity=".55"/><rect x="104" y="82" width="110" height="8" rx="4.0" fill="#FFFFFF" fill-opacity="0.7"/><rect x="124" y="210" width="34" height="50" rx="6" fill="#0142AC"/><rect x="180" y="180" width="34" height="80" rx="6" fill="#0185F3"/><rect x="236" y="190" width="34" height="70" rx="6" fill="#0185F3"/><rect x="292" y="140" width="34" height="120" rx="6" fill="#02EBFC"/><rect x="348" y="110" width="34" height="150" rx="6" fill="url(#ac)"/><path d="M140 180l56-34l56 14l56-52l56-24" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".9"/><circle cx="510" cy="150" r="58" fill="url(#ac)"/><path d="M490 222h40M494 240h32" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/><path d="M496 160l14 14l14-14M510 174v32" fill="none" stroke="#011042" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M510 72l0.0 -16.0" stroke="#02EBFC" stroke-width="4" stroke-linecap="round"/><path d="M566 94l11.5 -11.5" stroke="#02EBFC" stroke-width="4" stroke-linecap="round"/><path d="M454 94l-11.5 -11.5" stroke="#02EBFC" stroke-width="4" stroke-linecap="round"/><path d="M588 150l16.0 0.0" stroke="#02EBFC" stroke-width="4" stroke-linecap="round"/><path d="M432 150l-16.0 0.0" stroke="#02EBFC" stroke-width="4" stroke-linecap="round"/>
+</svg>
