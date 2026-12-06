@@ -27,7 +27,7 @@ export function Footer() {
           <h4>Empresa</h4>
           <ul>
             <li><a href="#sobre">Quem somos</a></li>
-            <li><a href="#produtos">Produtos Vionexa</a></li>
+            <li><a href="#produtos">Produtos BUDGETDEVELOP</a></li>
             <li><a href="#processo">Como trabalhamos</a></li>
             <li><a href="#faq">Perguntas frequentes</a></li>
             <li><a href="#contacto">Contacto</a></li>

@@ -38,7 +38,7 @@ export function Navbar() {
   return (
     <header className={`nav ${scrolled ? 'nav--scrolled' : ''}`}>
       <div className="container nav__inner">
-        <a href="#topo" className="nav__brand" aria-label="Vionexa, página inicial" onClick={() => setOpen(false)}>
+        <a href="#topo" className="nav__brand" aria-label="BUDGETDEVELOP, página inicial" onClick={() => setOpen(false)}>
           <Logo />
         </a>
 

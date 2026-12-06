@@ -36,7 +36,7 @@ export function Hero() {
         <a href="#servicos">Cloud e alojamento</a>
         <a href="#servicos">Redes e segurança</a>
         <a href="#servicos">Pagamentos M-Pesa e e-Mola</a>
-        <a href="#produtos">Produtos Vionexa</a>
+        <a href="#produtos">Produtos BUDGETDEVELOP</a>
       </div>
     </section>
   );

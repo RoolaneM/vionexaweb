@@ -5,11 +5,11 @@
  * ----------------------------------------------------------- */
 
 export const company = {
-  name: 'Vionexa',
-  legalName: 'Vionexa Lda',
+  name: 'BUDGETDEVELOP',
+  legalName: 'BUDGETDEVELOP Lda',
   tagline: 'Tecnologia, infraestrutura e serviços digitais',
-  email: 'comercial@vionexa.co.mz',
-  website: 'www.vionexa.co.mz',
+  email: 'comercial@budgetdevelop.co.mz',
+  website: 'www.budgetdevelop.co.mz',
   phone: '+258 84 428 5695',
   whatsapp: '258844285695', // formato internacional, sem "+" nem espaços
   address: 'Maputo, Moçambique', // TODO: morada completa
@@ -134,7 +134,7 @@ export const services: ServiceArea[] = [
       'Facturação, cobranças e pagamentos recorrentes',
       'Integração com APIs financeiras e reconciliação automática',
     ],
-    note: 'A Vionexa faz a integração técnica. O dinheiro é processado por bancos e operadores de pagamento licenciados.',
+    note: 'A BUDGETDEVELOP faz a integração técnica. O dinheiro é processado por bancos e operadores de pagamento licenciados.',
   },
   {
     id: 'internacionais', image: '/images/servicos/internacionais.webp', category: 'Negócio',
@@ -223,11 +223,22 @@ export const faqs = [
     a: 'Sim, todos. Pode usá-los por licença, por subscrição mensal ou com adaptações à sua organização. Peça uma demonstração.',
   },
   {
-    q: 'Como pago serviços internacionais através da Vionexa?',
+    q: 'Como pago serviços internacionais através da BUDGETDEVELOP?',
     a: 'Tratamos da compra de subscrições, licenças e créditos em plataformas estrangeiras. Os pagamentos passam por parceiros e meios de pagamento habilitados.',
   },
   {
-    q: 'A Vionexa é uma instituição financeira?',
+    q: 'A BUDGETDEVELOP é uma instituição financeira?',
     a: 'Não. Nos pagamentos fazemos apenas a integração técnica. Câmbio, saldo digital, custódia ou transferência de fundos só são prestados através de parceiros licenciados, conforme as autorizações exigidas em Moçambique, nomeadamente pelo Banco de Moçambique.',
   },
 ];
+
+/* Anúncio da mudança de nome (secção Sobre) */
+export const rebrand = {
+  label: 'Novidade',
+  title: 'A Vionexa agora é BUDGETDEVELOP',
+  previousName: 'Vionexa',
+  newName: 'BUDGETDEVELOP',
+  marketTime: '3 anos e 11 meses',
+  text:
+    'Depois de 3 anos e 11 meses no mercado como Vionexa, passámos a chamar-nos BUDGETDEVELOP. Mudou o nome; a equipa, os serviços e o compromisso com os nossos clientes continuam os mesmos.',
+};

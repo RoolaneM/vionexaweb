@@ -86,8 +86,8 @@ export function Services() {
               href="#contacto"
               className="btn btn--primary"
               onClick={() => {
-                sessionStorage.setItem('vionexa-service', selected.title);
-                window.dispatchEvent(new CustomEvent('vionexa:service', { detail: selected.title }));
+                sessionStorage.setItem('budgetdevelop-service', selected.title);
+                window.dispatchEvent(new CustomEvent('budgetdevelop:service', { detail: selected.title }));
                 setSelected(null);
               }}
             >

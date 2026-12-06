@@ -13,11 +13,11 @@ export function Contact() {
 
   // Preenche o serviço quando o utilizador vem do modal de serviços
   useEffect(() => {
-    const stored = sessionStorage.getItem('vionexa-service');
+    const stored = sessionStorage.getItem('budgetdevelop-service');
     if (stored) setForm((f) => ({ ...f, service: stored }));
     const onService = (e: Event) => setForm((f) => ({ ...f, service: (e as CustomEvent<string>).detail }));
-    window.addEventListener('vionexa:service', onService);
-    return () => window.removeEventListener('vionexa:service', onService);
+    window.addEventListener('budgetdevelop:service', onService);
+    return () => window.removeEventListener('budgetdevelop:service', onService);
   }, []);
 
   const update = (k: keyof FormState) => (e: { target: { value: string } }) => {
@@ -55,7 +55,7 @@ export function Contact() {
   };
 
   const whatsappHref = `https://wa.me/${company.whatsapp}?text=${encodeURIComponent(
-    `Olá Vionexa! ${form.service ? `Tenho interesse em: ${form.service}. ` : ''}Gostaria de mais informações.`,
+    `Olá BUDGETDEVELOP! ${form.service ? `Tenho interesse em: ${form.service}. ` : ''}Gostaria de mais informações.`,
   )}`;
 
   return (
@@ -97,10 +97,10 @@ export function Contact() {
             <select value={form.service} onChange={update('service')}>
               <option value="">Seleccione uma área</option>
               {services.map((s) => <option key={s.id} value={s.title}>{s.title}</option>)}
-              {form.service && !services.some((s) => s.title === form.service) && !['Produtos Vionexa', 'Outro'].includes(form.service) && (
+              {form.service && !services.some((s) => s.title === form.service) && !['Produtos BUDGETDEVELOP', 'Outro'].includes(form.service) && (
                 <option value={form.service}>{form.service}</option>
               )}
-              <option value="Produtos Vionexa">Produtos Vionexa</option>
+              <option value="Produtos BUDGETDEVELOP">Produtos BUDGETDEVELOP</option>
               <option value="Outro">Outro</option>
             </select>
           </Field>

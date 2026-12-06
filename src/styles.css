@@ -1,6 +1,6 @@
 /* ============ Tokens ============ */
 :root {
-  /* Paleta oficial Vionexa */
+  /* Paleta oficial BUDGETDEVELOP */
   --navy-900: #011042;   /* Azul-marinho: principal */
   --navy-800: #012067;   /* Azul profundo: institucional */
   --royal: #0142AC;      /* Azul royal: destaques */
@@ -262,6 +262,22 @@ button { font: inherit; cursor: pointer; }
 .about__mv { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin: 36px 0 0; padding-top: 28px; border-top: 1px solid var(--line); }
 .about__mv dt { font-weight: 800; color: var(--royal); margin-bottom: 6px; }
 .about__mv dd { margin: 0; color: var(--muted); font-size: .95rem; }
+.rebrand {
+  position: relative; margin-top: 28px; padding: 26px 28px; border-radius: var(--radius);
+  background: var(--grad-main); color: #dbe6ff; box-shadow: var(--shadow); overflow: hidden;
+}
+.rebrand::before { content: ''; position: absolute; inset: 0 0 auto; height: 4px; background: var(--grad-accent); }
+.rebrand h3 { color: #fff; font-size: 1.2rem; margin: 10px 0 14px; }
+.rebrand p { margin: 0 0 12px; font-size: .97rem; }
+.rebrand__label {
+  display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: .75rem; font-weight: 800;
+  letter-spacing: .06em; text-transform: uppercase; background: rgba(2, 235, 252, .15); color: var(--cyan);
+}
+.rebrand__names { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; color: var(--cyan); font-weight: 800; }
+.rebrand__old { color: #9fb2d9; text-decoration: line-through; text-decoration-thickness: 2px; }
+.rebrand__new { color: #fff; font-size: 1.15rem; }
+.rebrand__stat { margin: 0; padding-top: 12px; border-top: 1px solid rgba(255, 255, 255, .15); }
+.rebrand__stat strong { color: var(--cyan); font-size: 1.1rem; }
 .about__why h3 { font-size: 1.15rem; margin-bottom: 8px; }
 .why { list-style: none; padding: 0; margin: 0; }
 .why li { padding: 20px 0; border-bottom: 1px solid var(--line); }

@@ -1,6 +1,6 @@
-# Website Vionexa
+# Website BUDGETDEVELOP
 
-Site institucional da Vionexa Lda, feito com Vite, React e TypeScript.
+Site institucional da BUDGETDEVELOP Lda, feito com Vite, React e TypeScript.
 
 ## Como correr
 
@@ -25,7 +25,7 @@ Antes de publicar, substitua os valores marcados com `TODO`:
 
 ## Formulário de contacto
 
-Sem backend, o formulário abre o programa de e-mail do visitante com a mensagem já preenchida para `comercial@vionexa.co.mz`.
+Sem backend, o formulário abre o programa de e-mail do visitante com a mensagem já preenchida para `comercial@budgetdevelop.co.mz`.
 Para receber pedidos directamente, ligue o `onSubmit` em `src/components/Contact.tsx` a uma API própria ou a um serviço de formulários.
 
 ## Publicar

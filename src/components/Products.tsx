@@ -5,8 +5,8 @@ import { SectionHeader } from './SectionHeader';
 export function Products() {
   const requestDemo = (name: string) => {
     const label = `Demonstração: ${name}`;
-    sessionStorage.setItem('vionexa-service', label);
-    window.dispatchEvent(new CustomEvent('vionexa:service', { detail: label }));
+    sessionStorage.setItem('budgetdevelop-service', label);
+    window.dispatchEvent(new CustomEvent('budgetdevelop:service', { detail: label }));
   };
 
   return (
@@ -14,7 +14,7 @@ export function Products() {
       <div className="container">
         <SectionHeader
           light
-          title="Produtos Vionexa"
+          title="Produtos BUDGETDEVELOP"
           text="Sistemas nossos, já em funcionamento. Pode usá-los por licença, por subscrição mensal ou com adaptações à sua organização."
         />
         <ul className="products">
